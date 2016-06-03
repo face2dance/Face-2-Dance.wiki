@@ -1,7 +1,8 @@
-NOTA: Esto es un borrador, favor no publicar en el sitio.
+NOTA: ARTICULO LISTO PARA PUBLICAR ;)
 
-**MI PRIMER ARTICULO**
 
-En este articulo voy a hablar de lo chimba que es Github.  
+AQUI EMPIEZA EL ARTICULO
 
-lajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASL. lajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASLlajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASLlajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASLlajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASLlajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASLlajdlASDJÑLKAsjdñLKASDJ ÑLAKsdjñlkasdjñlaksdañlsdkjñASLDKJÑALSKDJÑALKdj ÑALDJKÑASL
+TITULO: <todavia no lo se>
+
+bUENOINCSJDS J KSDJK JSDH KLASKDF LKASJDHF LAKSJDF LAKSJDF LAKJSDHFLKAJSDHFLAJSDK 
