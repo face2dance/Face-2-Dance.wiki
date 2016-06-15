@@ -1,8 +1,7 @@
-NOTA: ARTICULO LISTO PARA PUBLICAR ;)
+Cuando vemos sus frágiles, tonificados y fuertes cuerpos  moviéndose con tanta espontaneidad y facilidad, tal vez no llega a nuestra mente todo el esfuerzo, disciplina, trabajo duro, fortaleza física y mental  que requiere ser bailarín.
+Además del rigor que acompaña la profesión de ser bailarín, por el hecho de ser observado por un público. El ser juzgado por los expertos que parecen un tribunal  que mira si tienes el cuerpo, peso, edad, postura, oído, fuerza, simpatía, elasticidad, entre otras cualidades, condiciones que resuelven si puedes lograr ser lo que quieres.
+Pero realmente quien dice que es lo que se puede lograr, porque razón darse por vencidos, será que esa expresión “Ser bailarín es una carrera que cuesta mucho y dura poco”, es suficiente para detenerse, para cambiar de rumbo, para dejar lo que se quiere, y enjaularnos en una profesión que nos dé un sustento pero que no haga que nuestro corazón se sienta realmente vivo.
+He notado que vivimos con tantas restricciones  acerca de lo que se necesita para disfrutar de la danza, y a mí, que empecé a bailar tardíamente y que abandone varias veces este camino que me hace tan feliz, me queda claro que los obstáculos se encuentran en la mente,  el cuerpo da mucho más de lo que he imaginado. 
+Uno de los grandes tabúes que existe y he escuchado decir repetitivamente por varias personas que desean mejorar su técnica en determinado ritmo, hasta llegar inclusive a participar en competencias de baile, presentarse a un gran público es el de la “edad”. 
+Pero como permitir que un número defina nuestra vida, si tenemos ese anhelo de progresar, de lograr lo que tanto soñamos, porque no tomar la desición de cambiar, y asi se interpongan todas las restricciones que existen en  el camino que queremos seguir, luchar, y no estoy diciendo que vaya a ser fácil… Pero que felicidad obtendremos cuando estemos haciendo lo que alguna vez pensamos imposible, o lo que muchos estaban seguros de que no lograrías.
 
-
-AQUI EMPIEZA EL ARTICULO
-
-TITULO: <todavia no lo se>
-
-bUENOINCSJDS J KSDJK JSDH KLASKDF LKASJDHF LAKSJDF LAKSJDF LAKJSDHFLKAJSDHFLAJSDK 
