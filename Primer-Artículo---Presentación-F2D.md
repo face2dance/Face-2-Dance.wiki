@@ -4,7 +4,7 @@
 
 Tenemos un objetivo trazado, con posibilidades de crear múltiples caminos y también, múltiples destinos; los que deseemos, los que imaginemos, que inexorablemente nos llevarán al mismo objetivo.
 
-Es como aquel antiguo cuento del criado y la muerte, en el que un hombre ve a la muerte y huye despavorido a fin de esconderse de ella, cuando al llegar al lugar de su escondite allí le estaba esperando...
+Es como aquel antiguo cuento de _El Criado y La Muerte_, en el que un hombre ve a la muerte y huye despavorido a fin de esconderse de ella, cuando al llegar al lugar de su escondite allí le estaba esperando...
 
 Así como huimos con terror de la vejez y la muerte, así mismo huimos muchas veces de nuestro objetivo, de nuestras posibilidades de crear nuestros caminos; nos volvemos expertos en hacerle el quite a la vida misma.
 
