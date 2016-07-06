@@ -15,8 +15,10 @@ Elija sus objetivos
 
 A continuación, anote 2-3 metas sencillas y alcanzables. Usted puede estar luchando con algún paso que en su rutina de baile le sea complicado, por ejemplo. Mientras usted no pueda garantizar que será capaz de lograr un giro triple al final de la clase, su objetivo podría ser pedir a su maestro o un amigo que le permita ver sus giros, y ayudarles en el entrenamiento de estos.
 
-Una vez finalizada la clase, tomese un tiempo para analizar los momentos durante la clase, para anotar las respuestas a las siguientes preguntas. Dado que esta es una autoevaluación , sea honesto ( y justo ... ya que los bailarines a menudo son sus peores críticos ) al contestar.
+Una vez finalizada la clase, tómese un tiempo para analizar los momentos durante la clase, para anotar las respuestas a las siguientes preguntas. Dado que esta es una autoevaluación, sea honesto y justo al contestar... Ya que los bailarines a menudo son sus peores críticos.
 
-¿Qué he hecho bien ?
-¿Dónde tengo que mejorar ?
+¿Qué he hecho bien?
+¿Que necesito mejorar?
+
+Lista de al menos tres respuestas para cada pregunta y asegurándose que sea equilibrada, con el mismo número de contestación para cada categoría. Recuerde:es igual de importante reconocer lo que hizo bien, tal vez incluso más, ya que esta área a menudo se pasa por alto. La mayoría de los bailarines son tan ocupados siendo duros con si mismos.
 
